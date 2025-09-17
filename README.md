@@ -10,4 +10,4 @@
 * 🌍 Eager to collaborate on innovative projects in NLP  
 * 📫 Reach me at: **aniezka.sherbakova@gmail.com**
 
-* My Website: [**aniezka.github.io**](https://aniezka.github.io/)
+My Website: [**aniezka.github.io**](https://aniezka.github.io/)
