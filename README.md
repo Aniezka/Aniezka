@@ -8,4 +8,6 @@
 * 🧠 Background in linguistics, ML/DL, and research  
 * 💻 Experience as ML Engineer on EU-funded projects (fake news detection, illicit firearms trafficking, terrorist content identification online)  
 * 🌍 Eager to collaborate on innovative projects in NLP  
-* 📫 Reach me at: **aniezka.sherbakova@gmail.com**  
+* 📫 Reach me at: **aniezka.sherbakova@gmail.com**
+
+* My Website: [**aniezka.github.io**](https://aniezka.github.io/)
